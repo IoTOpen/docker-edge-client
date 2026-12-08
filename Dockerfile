@@ -1,4 +1,4 @@
-FROM debian:trixie
+FROM debian:trixie-slim
 
 ADD opt /opt
 ADD https://pkg.iotopen.se/conf/iotopen.gpg.key /root/iotopen.gpg.key
