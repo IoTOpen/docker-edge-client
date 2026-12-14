@@ -6,6 +6,11 @@ on:
     - "master"
     tags:
     - "*.*.*"
+  # Manual rebuild, e.g. after a new iotopen-edge or iotopen-rt release.
+  workflow_dispatch:
+  # Weekly rebuild to pick up new packages and Debian security fixes.
+  schedule:
+  - cron: "0 4 * * 1"
 
 jobs:
   docker:
